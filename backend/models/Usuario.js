@@ -5,7 +5,7 @@ const Usuario = db.define('usuario', {
     codUsuario: {
         type: DataTypes.INTEGER,
         primaryKey: true,
-        autoIncrement: false
+        autoIncrement: true
     },
     nome: {
         type: DataTypes.STRING(100),

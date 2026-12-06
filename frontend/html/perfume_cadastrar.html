@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style_cad.css">
+    <script src="../js/cadastrar_p.js" defer></script>
+    <title>Cadastrar Perfume</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Home</a>
+
+            <span class="titulo_menu">Usuários</span>
+            <a href="./usuario_cadastrar.html">Cadastrar</a>
+            <a href="./usuario_listar.html">Listar</a>
+            <a href="./usuario_consultar.html">Consultar</a>
+            <a href="./usuario_atualizar.html">Atualizar</a>
+            <a href="./usuario_apagar.html">Apagar</a>
+            <br><hr><br>
+
+            <span class="titulo_menu">Perfumes</span>
+            <a href="./perfume_cadastrar.html">Cadastrar</a>
+            <br><hr><br>
+        </nav>
+    </header>
+    <main>
+        <h1>Cadastrar Novo Perfume</h1>
+        <br><br>
+        <form>
+            <label for="fragrancia">Fragrância</label><br>
+            <select id="fragrancia" required>
+                <option value="AMADEIRADO">AMADEIRADO</option>
+                <option value="FLORAL">FLORAL</option>
+                <option value="CITRICO">CITRICO</option>
+            </select><br><br>
+
+            <label for="volume">Volume (ml)</label><br>
+            <input type="number" id="volume" required><br><br>
+
+            <label for="quantidade">Quantidade</label><br>
+            <input type="number" id="quantidade" required><br><br>
+
+            <label for="preco">Preço (R$)</label><br>
+            <input type="number" step="0.01" id="preco" required><br><br>
+
+            <label for="idUsuario">Código do Usuário</label><br>
+            <input type="number" id="idUsuario" required><br><br>
+
+            <button id="btn_cadastrar">Cadastrar Perfume</button><br><br>
+        </form>
+
+        <div id="resposta" class="resposta"></div>
+    </main>
+</body>
+</html>

@@ -15,3 +15,5 @@ const cadastrar = async (req, res) => {
         res.status(500).json({message: 'Erro ao cadastrar o perfume.'})
     }
 }
+
+module.exports = { cadastrar }

@@ -1,9 +1,12 @@
 const { Sequelize } = require('sequelize')
 
-const db = new Sequelize('db_crud','root','root',{
+const conn = new Sequelize('nome_banco', 'root', 'luiza', {
     host: 'localhost',
     dialect: 'mysql',
-    port: 3306
+    dialectOptions: {
+        ssl: false,
+        allowPublicKeyRetrieval: true
+    }
 })
 
-module.exports = db
+module.exports = conn

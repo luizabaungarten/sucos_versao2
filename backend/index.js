@@ -3,8 +3,8 @@ const app = express()
 const cors = require('cors')
 
 const conn = require('./db/conn')
-const hospedeController = require('./controller/hospede.controller')
-const quartoController = require('./controller/quarto.controller')
+const usuarioController = require('./controller/usuario.controller')
+const perfumeController = require('./controller/perfume.controller')
 
 const hostname =  'localhost' // 127.0.0.1
 const PORT = 3000
@@ -16,6 +16,9 @@ app.use(express.json())
 app.use(cors())
 
 //--------------- Rotas --------------
+
+console.log('Usuario:', usuarioController)
+console.log('Perfume:', perfumeController)
 
 app.post('/usuario', usuarioController.cadastrar)
 app.get('/usuario/:id', usuarioController.buscarPorCod)
